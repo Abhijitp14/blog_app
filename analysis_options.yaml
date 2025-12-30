@@ -1,0 +1,10 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Enforces using const when a const constructor is available
+    prefer_const_constructors: true
+    # Enforces using const for immutable lists, maps, etc.
+    prefer_const_literals_to_create_immutables: true
+    # Enforces using const for top-level or static declarations when possible
+    prefer_const_declarations: true
